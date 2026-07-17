@@ -1,0 +1,26 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "username/lesson_00"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn count_qualified_students(Array[Student], (Student) -> ExamResult) -> Int
+
+pub fn is_qualified(Student, Double) -> ExamResult
+
+// Errors
+
+// Types and methods
+type ExamResult derive(@debug.Debug)
+
+pub(all) struct Student {
+  id : String
+  score : Double
+}
+
+// Type aliases
+
+// Traits
+

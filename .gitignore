@@ -1,0 +1,25 @@
+# MoonBit build output
+_build/
+target/
+target
+
+# MoonBit dependencies (downloaded packages)
+.mooncakes/
+
+# MoonBit agent/cache
+.moonagent/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & env
+*.log
+.env
