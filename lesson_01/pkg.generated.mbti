@@ -1,5 +1,5 @@
 // Generated using `moon info`, DON'T EDIT IT
-package "username/lesson_00"
+package "username/lesson_01"
 
 import {
   "moonbitlang/core/debug",

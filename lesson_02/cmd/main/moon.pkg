@@ -1,0 +1,7 @@
+// import {
+//   "zhuchentong/lesson_02" @lib,
+// }
+
+options(
+  "is-main": true,
+)

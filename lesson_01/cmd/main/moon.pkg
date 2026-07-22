@@ -1,5 +1,5 @@
 import {
-  "username/lesson_00" @examine,
+  "username/lesson_01" @examine,
 }
 
 pkgtype(kind: "executable")
